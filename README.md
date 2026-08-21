@@ -1,3 +1,5 @@
+
+
 # 🎯 Langchain 1.0 智能旅行规划助手
 
 基于 Langchain 1.1.0 和 Qwen3-max 的**完整学习项目**，包含 **15 个循序渐进的示例**（基础 10 个 + 高级 5 个），全面展示 Langchain 从入门到生产级应用的核心能力。
@@ -95,6 +97,7 @@ uv run python src/run_all_examples.py 5
 - langchain==1.1.0
 - langchain-core==1.1.0
 - langchain-openai==1.1.0
+- langchain-community>=0.4.1
 - dashscope
 - qwen3-max (LLM)
 
